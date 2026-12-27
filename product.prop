@@ -40,4 +40,4 @@ ro.fm.fake_chan_3=10750 -205
 debug.hwui.skia_tracing_enabled=false
 debug.hwui.skia_use_perfetto_track_events=false
 # Lunaris
-ro.lunaris.maintainer=UmeshSima
+ro.lineage.maintainer=UmeshSima
